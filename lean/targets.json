@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-075810-C831-OudraSQuadraticFloorConjectureForA248183",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $d(n)=\\min\\{k\\ge1:\\frac14-\\sum_{h=1}^k\\frac1{h(h+1)(h+2)}<n^{-2}\\}$. The minimum exists for all $n\\ge1$, $d(1)=1$, and $d(n)=\\lfloor\\sqrt{n^2/2+1}-\\frac12\\rfloor$ for $n\\ge2$. The plateau positions $\\{n:d(n+1)=d(n)\\}$ (A248184) and jump positions $\\{n:d(n+1)=d(n)+1\\}$ (A248185) partition the positive integers, with natural densities $1-1/\\sqrt2$ and $1/\\sqrt2$. The $j$th jump position is $e_j=\\lceil\\sqrt{2(j+1)(j+2)}\\rceil-1=\\lfloor\\sqrt{2(j+1)(j+2)-1}\\rfloor$ for $j\\ge1$.",
+          "title": "Oudra's quadratic floor conjecture for A248183",
+          "value": "It is the quadratic analogue of the cubic case, settling a second conjecture of Oudra and giving exact jump positions and densities for the A248183 family.\n\nThe residual telescopes to the reciprocal of twice the product of the two integers following the index, which turns the threshold condition into a quadratic inequality in the index. A congruence argument modulo 4 (the relevant quadratic values are divisible by 4, while the square of the argument is congruent to 0 or 1 modulo 4) rules out equality cases and gives the exact floor formula. A derivative bound gives zero-one increments, and the jump formula and densities follow."
+        },
+        "zh": {
+          "statement": "设 $d(n)=\\min\\{k\\ge1:\\frac14-\\sum_{h=1}^k\\frac1{h(h+1)(h+2)}<n^{-2}\\}$。该最小值对所有 $n\\ge1$ 存在,$d(1)=1$,且当 $n\\ge2$ 时 $d(n)=\\lfloor\\sqrt{n^2/2+1}-\\frac12\\rfloor$。平台位置 $\\{n:d(n+1)=d(n)\\}$(A248184)与跳跃位置 $\\{n:d(n+1)=d(n)+1\\}$(A248185)构成正整数的划分,其自然密度分别为 $1-1/\\sqrt2$ 与 $1/\\sqrt2$。第 $j$ 个跳跃位置为 $e_j=\\lceil\\sqrt{2(j+1)(j+2)}\\rceil-1=\\lfloor\\sqrt{2(j+1)(j+2)-1}\\rfloor$($j\\ge1$)。",
+          "title": "Oudra 关于 A248183 的二次取整猜想",
+          "value": "这是立方情形的二次类比,解决了 Oudra 的第二个猜想,并给出 A248183 系列数列的精确跳跃位置与密度。\n\n余项裂项求和为指标之后两个整数之积的二倍的倒数,使阈值条件化为关于指标的二次不等式。模 4 的同余论证(相关二次式的值被 4 整除,而自变量的平方模 4 余 0 或 1)排除了等号情形并给出精确取整公式。导数估计给出零一增量,进而得到跳跃公式与密度。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 171–172, 175–185",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang. The conjecture is due to Ridouane Oudra (OEIS A248183, September 6, 2023); the sequences are by Clark Kimberling.",
+        "revision": "4ed543905291ee1e4c56a186e50560a534dce2dd",
+        "sha256": "08d94c918846b6f8fa42956f91078924a481bec4e30227f56317aa6be90645b5"
+      },
+      "state": "preparing",
+      "target_digest": "cddce4f4bcc318ef16e99bf7706057b7cb62611d22c878a1a5790bd3b19cadaf"
+    }
+  }
 }
